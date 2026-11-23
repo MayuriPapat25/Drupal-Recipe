@@ -1,0 +1,23 @@
+name: Recipe Detail
+description: Displays recipe information including title, preparation time, cuisine and image.
+group: Recipes
+
+props:
+  type: object
+  properties:
+    title:
+      type: string
+      title: Recipe Title
+    prep_time:
+      type: integer
+      title: Preparation Time
+    cuisine:
+      type: string
+      title: Cuisine
+    image:
+      type: string
+      title: Recipe Image URL
+  required:
+    - title
+    - prep_time
+    - cuisine
