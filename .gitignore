@@ -2,8 +2,23 @@
 /vendor/
 /web/core/
 /web/modules/contrib/
-/web/themes/contrib/
+/web/themes/contrib/*
 /web/profiles/contrib/
+
+# Exception: assignment Part 2 work lives inside the contrib Bootstrap Barrio
+# theme. Track only those files. NOTE: `composer update` of bootstrap_barrio
+# overwrites this folder - re-check these files with `git status` afterwards.
+!/web/themes/contrib/bootstrap_barrio/
+/web/themes/contrib/bootstrap_barrio/*
+!/web/themes/contrib/bootstrap_barrio/bootstrap_barrio.theme
+!/web/themes/contrib/bootstrap_barrio/components/
+/web/themes/contrib/bootstrap_barrio/components/*
+!/web/themes/contrib/bootstrap_barrio/components/recipe-detail/
+!/web/themes/contrib/bootstrap_barrio/templates/
+/web/themes/contrib/bootstrap_barrio/templates/*
+!/web/themes/contrib/bootstrap_barrio/templates/content/
+/web/themes/contrib/bootstrap_barrio/templates/content/*
+!/web/themes/contrib/bootstrap_barrio/templates/content/node--banana-strawberry-smoothie.html.twig
 /web/libraries/
 /drush/Commands/contrib/
 
@@ -43,3 +58,6 @@
 .idea/
 .vscode/
 *.save
+
+# OAuth keys for Simple OAuth - never commit
+/private/
